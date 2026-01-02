@@ -1,0 +1,160 @@
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Roboto', sans-serif;
+ flex: 1
+}
+
+.header-section {
+  background: #1f2937;
+  display: flex;  
+  flex-direction: column;  
+  padding: 10%;
+  padding-top: 2%;
+}
+
+.header {
+  display: flex;
+  color: #f9faf8;
+  justify-content: space-between;
+  padding-bottom: 5%;
+}
+
+.logo {
+  color: #f9faf8;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+ul {
+  font-size: 18px;
+  display: flex;
+  color: #e5e7eb;
+  list-style-type: none;
+  gap: 10px
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+}
+
+.text{
+  color: #f9faf8;
+  font-size: 48px;
+  font-weight: 900;
+}
+
+.subtext {
+  color: #e5e7eb;
+  font-size: 18px;
+}
+
+.signup-hero {
+  background: #3882f6;
+  color: #f9faf8;
+  margin: 10px;
+  padding:20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.placeholder {
+  width:200px;
+  height:auto;
+}
+
+.info-section {
+  padding-left: 10%;
+  padding-right: 10%;
+  display:flex;
+  justify-content: center;
+  gap: 10px;
+  padding-bottom: 5%;
+}
+
+.info-title {
+  font-size: 36px;
+  color: #1f2937;
+  text-align: center;
+  font-weight: 900;
+  padding-top: 5%;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+}
+
+.item-image {
+  width:150px;
+  height:auto;
+}
+
+.items .subtext{
+  color: #1f2937;
+  align-self: center;
+}
+.quote {
+  background: #e5e7eb;
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+  font-style: italic;
+  padding-left: 10%;
+  padding-right: 10%;
+  padding-top:10%;
+  padding-bottom:10%;
+  text-align: center;
+}
+
+.citation {
+  font-size: 18px;
+  font-weight: 900;
+  font-style:normal;
+  padding-left: 25%;
+}
+
+.action-section {
+  padding-left: 10%;
+  padding-right: 10%;
+  margin: 50px;
+  margin-bottom: 150px;
+}
+
+.blue-box {
+  padding: 10%;
+  padding-top: 5%;
+  padding-bottom: 5%;
+  background: #3882f6;
+  display: flex;
+  justify-content: space-between;
+}
+
+.action {
+  font-size: 24px;
+  color: #f9faf8;
+  font-weight: bold;
+}
+
+.signup {
+  background:transparent;
+  border: 1px solid #f9faf8;
+  color: #f9faf8;
+  margin:5px;
+  padding:5px;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1f2937;
+  color: #f9faf8;
+
+}
